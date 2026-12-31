@@ -1,0 +1,16 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+policy_index/
+.env
+database.db
+.python-version
+uv.lock 
+timepass.py
